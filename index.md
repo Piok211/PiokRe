@@ -12,3 +12,4 @@ layout: defalt
 #Contacts
 -email: thonmanyok5@gmail.com
 -telegram: JAYDEN
+that's some about me  that ii could say.
